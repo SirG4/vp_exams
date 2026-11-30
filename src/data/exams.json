@@ -308,6 +308,7 @@
       "session": "afternoon",
       "rooms": [
         { "roomNumber": "E-204", "label": "Block E · Room E-204", "imageFile": "E-204.jpg", "rollNumbers": [] },
+        { "roomNumber": "E-201", "label": "Block E · Room E-201", "imageFile": "E-201.png", "rollNumbers": [] },
         { "roomNumber": "E-301", "label": "Block E · Room E-301", "imageFile": "E-301.jpg", "rollNumbers": [] },
         { "roomNumber": "E-303", "label": "Block E · Room E-303", "imageFile": "E-303.jpg", "rollNumbers": [] },
         { "roomNumber": "F-205", "label": "Block F · Room F-205", "imageFile": "F-205.jpg", "rollNumbers": [] },
