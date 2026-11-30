@@ -197,6 +197,15 @@
         { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "27A_W006.JPG", "rollNumbers": [] },
         { "roomNumber": "W008", "label": "Block W · Room W008", "imageFile": "27A_W008.JPG", "rollNumbers": [] }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "November 30 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "30M_V012.JPG", "rollNumbers": [] },
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "30M_V013.JPG", "rollNumbers": [] }
+      ]
     }
   ]
 }
