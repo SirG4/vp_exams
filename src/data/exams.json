@@ -265,6 +265,38 @@
         { "roomNumber": "X006", "label": "Block X · Room X006", "imageFile": "02A_X006.JPG", "rollNumbers": [] },
         { "roomNumber": "X008", "label": "Block X · Room X008", "imageFile": "02A_X008.JPG", "rollNumbers": [] }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "December 3 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "03M_V013.jpg", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "December 4 Afternoon",
+      "session": "afternoon",
+      "rooms": [
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "04A_V013.jpg", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "December 4 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "04M_V013.jpg", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "label": "December 5 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "05M_V208.jpg", "rollNumbers": [] }
+      ]
     }
   ]
 }
