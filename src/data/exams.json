@@ -270,6 +270,15 @@
         { "roomNumber": "M-309", "label": "Block M · Room M-309", "imageFile": "M-309.jpg", "rollNumbers": [] },
         { "roomNumber": "M-315", "label": "Block M · Room M-315", "imageFile": "M-315.jpg", "rollNumbers": [] }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "label": "November 30 (Morning)",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "30M_V012.JPG", "rollNumbers": [] },
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "30M_V013.JPG", "rollNumbers": [] }
+      ]
     }
   ]
 }
