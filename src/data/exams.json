@@ -3,219 +3,6 @@
   "endTime": "12:15",
   "exams": [
     {
-      "date": "2026-11-17",
-      "label": "November 17",
-      "rooms": [
-        { "roomNumber": "V002", "label": "Block V · Room V002", "imageFile": "V002.JPG", "rollNumbers": [] },
-        { "roomNumber": "V003", "label": "Block V · Room V003", "imageFile": "V003.JPG", "rollNumbers": [] },
-        { "roomNumber": "V004", "label": "Block V · Room V004", "imageFile": "V004.JPG", "rollNumbers": [] },
-        { "roomNumber": "V009-1", "label": "Block V · Room V009 (Plan 1)", "imageFile": "V009_1.jpg", "rollNumbers": [] },
-        { "roomNumber": "V009-2", "label": "Block V · Room V009 (Plan 2)", "imageFile": "V009_2.JPG", "rollNumbers": [] },
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "V014.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "W006.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "label": "November 20 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "20M_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "20M_V013.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "label": "November 20 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V002", "label": "Block V · Room V002", "imageFile": "20A_V002.jpg", "rollNumbers": [] },
-        { "roomNumber": "V003", "label": "Block V · Room V003", "imageFile": "20A_V003.JPG", "rollNumbers": [] },
-        { "roomNumber": "V004", "label": "Block V · Room V004", "imageFile": "20A_V004.JPG", "rollNumbers": [] },
-        { "roomNumber": "V009", "label": "Block V · Room V009", "imageFile": "20A_V009.JPG", "rollNumbers": [] },
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "20A_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "20A_V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "20A_V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "20A_V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "20A_V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "20A_V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "20A_V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "20A_V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "20A_W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "20A_W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "20A_W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "20A_W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "20A_W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "20A_W006.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "label": "November 21 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "21M_V012.jpg", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "label": "November 21 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V002", "label": "Block V · Room V002", "imageFile": "21A_V002.JPG", "rollNumbers": [] },
-        { "roomNumber": "V003", "label": "Block V · Room V003", "imageFile": "21A_V003.JPG", "rollNumbers": [] },
-        { "roomNumber": "V004", "label": "Block V · Room V004", "imageFile": "21A_V004.JPG", "rollNumbers": [] },
-        { "roomNumber": "V009", "label": "Block V · Room V009", "imageFile": "21A_V009.JPG", "rollNumbers": [] },
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "21A_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "21A_V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "21A_V014.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "21A_V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "21A_V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "21A_V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "21A_V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "21A_V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "21A_V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "21A_W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "21A_W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "21A_W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "21A_W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "21A_W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "21A_W006.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "label": "November 23 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "23M_V013.jpg", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "label": "November 25 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "25M_V013.jpg", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "label": "November 25 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V002", "label": "Block V · Room V002", "imageFile": "25A_V002.JPG", "rollNumbers": [] },
-        { "roomNumber": "V003", "label": "Block V · Room V003", "imageFile": "25A_V003.JPG", "rollNumbers": [] },
-        { "roomNumber": "V004", "label": "Block V · Room V004", "imageFile": "25A_V004.JPG", "rollNumbers": [] },
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "25A_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "25A_V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "25A_V014.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "25A_V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "25A_V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "25A_V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "25A_V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "25A_V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "25A_V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "25A_W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "25A_W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "25A_W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "25A_W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "25A_W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "25A_W006.JPG", "rollNumbers": [] },
-        { "roomNumber": "W008", "label": "Block W · Room W008", "imageFile": "25A_W008.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "label": "November 26 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "26A_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "26A_V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "26A_V014.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "26A_V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "26A_V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "26A_V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "26A_V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "26A_V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "26A_V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "26A_W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "26A_W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "26A_W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "26A_W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "26A_W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "26A_W006.JPG", "rollNumbers": [] },
-        { "roomNumber": "W008", "label": "Block W · Room W008", "imageFile": "26A_W008.JPG", "rollNumbers": [] },
-        { "roomNumber": "X003", "label": "Block X · Room X003", "imageFile": "26A_X003.JPG", "rollNumbers": [] },
-        { "roomNumber": "X004", "label": "Block X · Room X004", "imageFile": "26A_X004.JPG", "rollNumbers": [] },
-        { "roomNumber": "X005", "label": "Block X · Room X005", "imageFile": "26A_X005.JPG", "rollNumbers": [] },
-        { "roomNumber": "X006", "label": "Block X · Room X006", "imageFile": "26A_X006.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "label": "November 27 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "27M_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "27M_V013.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "label": "November 27 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V009", "label": "Block V · Room V009", "imageFile": "27A_V009.JPG", "rollNumbers": [] },
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "27A_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "27A_V013.JPG", "rollNumbers": [] },
-        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "27A_V014.JPG", "rollNumbers": [] },
-        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "27A_V201.JPG", "rollNumbers": [] },
-        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "27A_V202.JPG", "rollNumbers": [] },
-        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "27A_V203.JPG", "rollNumbers": [] },
-        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "27A_V207.JPG", "rollNumbers": [] },
-        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "27A_V208.JPG", "rollNumbers": [] },
-        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "27A_V209.JPG", "rollNumbers": [] },
-        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "27A_W001.JPG", "rollNumbers": [] },
-        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "27A_W002.JPG", "rollNumbers": [] },
-        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "27A_W003.JPG", "rollNumbers": [] },
-        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "27A_W004.JPG", "rollNumbers": [] },
-        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "27A_W005.JPG", "rollNumbers": [] },
-        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "27A_W006.JPG", "rollNumbers": [] },
-        { "roomNumber": "W008", "label": "Block W · Room W008", "imageFile": "27A_W008.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "label": "November 30 Morning",
-      "session": "morning",
-      "rooms": [
-        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "30M_V012.JPG", "rollNumbers": [] },
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "30M_V013.JPG", "rollNumbers": [] }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "label": "November 30 Afternoon",
-      "session": "afternoon",
-      "rooms": [
-        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "30A_V013.jpg", "rollNumbers": [] }
-      ]
-    },
-    {
       "date": "2026-12-01",
       "label": "December 1 Morning",
       "session": "morning",
@@ -296,6 +83,58 @@
       "session": "morning",
       "rooms": [
         { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "05M_V208.jpg", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "December 7 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "07M_V012.JPG", "rollNumbers": [] },
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "07M_V013.JPG", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "label": "December 7 Afternoon",
+      "session": "afternoon",
+      "rooms": [
+        { "roomNumber": "V009", "label": "Block V · Room V009", "imageFile": "07A_V009.JPG", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "label": "December 8 Afternoon",
+      "session": "afternoon",
+      "rooms": [
+        { "roomNumber": "V013", "label": "Block V · Room V013", "imageFile": "08A_V013.JPG", "rollNumbers": [] },
+        { "roomNumber": "V014", "label": "Block V · Room V014", "imageFile": "08A_V014.JPG", "rollNumbers": [] },
+        { "roomNumber": "V201", "label": "Block V · Room V201", "imageFile": "08A_V201.JPG", "rollNumbers": [] },
+        { "roomNumber": "V202", "label": "Block V · Room V202", "imageFile": "08A_V202.JPG", "rollNumbers": [] },
+        { "roomNumber": "V203", "label": "Block V · Room V203", "imageFile": "08A_V203.JPG", "rollNumbers": [] },
+        { "roomNumber": "V207", "label": "Block V · Room V207", "imageFile": "08A_V207.JPG", "rollNumbers": [] },
+        { "roomNumber": "V208", "label": "Block V · Room V208", "imageFile": "08A_V208.JPG", "rollNumbers": [] },
+        { "roomNumber": "V209", "label": "Block V · Room V209", "imageFile": "08A_V209.JPG", "rollNumbers": [] },
+        { "roomNumber": "W001", "label": "Block W · Room W001", "imageFile": "08A_W001.JPG", "rollNumbers": [] },
+        { "roomNumber": "W002", "label": "Block W · Room W002", "imageFile": "08A_W002.JPG", "rollNumbers": [] },
+        { "roomNumber": "W003", "label": "Block W · Room W003", "imageFile": "08A_W003.JPG", "rollNumbers": [] },
+        { "roomNumber": "W004", "label": "Block W · Room W004", "imageFile": "08A_W004.JPG", "rollNumbers": [] },
+        { "roomNumber": "W005", "label": "Block W · Room W005", "imageFile": "08A_W005.JPG", "rollNumbers": [] },
+        { "roomNumber": "W006", "label": "Block W · Room W006", "imageFile": "08A_W006.JPG", "rollNumbers": [] },
+        { "roomNumber": "W007", "label": "Block W · Room W007", "imageFile": "08A_W007.JPG", "rollNumbers": [] },
+        { "roomNumber": "X002", "label": "Block X · Room X002", "imageFile": "08A_X002.JPG", "rollNumbers": [] },
+        { "roomNumber": "X003", "label": "Block X · Room X003", "imageFile": "08A_X003.JPG", "rollNumbers": [] },
+        { "roomNumber": "X004", "label": "Block X · Room X004", "imageFile": "08A_X004.JPG", "rollNumbers": [] },
+        { "roomNumber": "X006", "label": "Block X · Room X006", "imageFile": "08A_X006.JPG", "rollNumbers": [] },
+        { "roomNumber": "X008", "label": "Block X · Room X008", "imageFile": "08A_X008.JPG", "rollNumbers": [] }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "December 9 Morning",
+      "session": "morning",
+      "rooms": [
+        { "roomNumber": "V012", "label": "Block V · Room V012", "imageFile": "09M_V012.jpg", "rollNumbers": [] }
       ]
     }
   ]
